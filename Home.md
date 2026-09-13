@@ -7,14 +7,4 @@
 COME BACK!!!
 It's simple, and Example:
 `go get github.com/hackerCreeper/staa`
-in terminal, and Example of use:
-`package main`
-
-`import(`
-`	"staa"`
-`)`
-
-`func main() {`
-`	converted := staa.Convert("< hackerCreeper >")` // Every ASCII chars in staa!
-`	converted.Print()`
-`}`
+in terminal, and Example of use is in **Example.go** file.
